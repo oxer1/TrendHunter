@@ -1,6 +1,6 @@
 {
     "meta": {
-        "scanDate": "2026-11-28T09:58:11.298Z",
+        "scanDate": "2026-11-28T18:08:41.289Z",
         "version": "2.5.0",
         "totalTrends": 0,
         "categories": [
@@ -174,7 +174,7 @@
             "category": "AI",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-11-28T09:58:11.298Z",
+            "lastScan": "2026-11-28T18:08:41.289Z",
             "note": null
         },
         {
@@ -191,10 +191,11 @@
             "name": "EGR Global",
             "url": "https://egr.global",
             "category": "iGaming",
-            "status": "healthy",
+            "status": "error",
             "method": "metadata-only",
-            "lastScan": "2026-11-28T09:58:11.298Z",
-            "fallbackUsed": "metadata-only"
+            "lastScan": "2026-11-28T18:08:41.289Z",
+            "fallbackUsed": "metadata-only",
+            "errorReason": "HTTP 429"
         },
         {
             "name": "IAGR",
@@ -202,17 +203,18 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-11-28T09:58:11.298Z",
+            "lastScan": "2026-11-28T18:08:41.289Z",
             "fallbackUsed": "search-summary"
         },
         {
             "name": "UK Gambling Commission",
             "url": "https://gamblingcommission.gov.uk",
             "category": "iGaming",
-            "status": "healthy",
+            "status": "error",
             "method": "direct",
-            "lastScan": "2026-11-28T09:58:11.298Z",
-            "note": "Regulatory updates"
+            "lastScan": "2026-11-28T18:08:41.289Z",
+            "note": "Regulatory updates",
+            "errorReason": "HTTP 429"
         },
         {
             "name": "Malta Gaming Authority (MGA)",
@@ -229,19 +231,18 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-11-25T03:33:52.847Z",
+            "lastScan": "2026-11-28T18:08:41.289Z",
             "note": "EU regulatory insights"
         },
         {
             "name": "NJ DGE",
             "url": "https://nj.gov/oag/ge",
             "category": "iGaming",
-            "status": "error",
+            "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-11-20T23:46:05.981Z",
+            "lastScan": "2026-11-28T18:08:41.289Z",
             "note": "PDF-based reports",
-            "fallbackUsed": "manual_link_drop",
-            "errorReason": "HTTP 503"
+            "fallbackUsed": "manual_link_drop"
         },
         {
             "name": "X / Twitter",
@@ -257,11 +258,10 @@
             "name": "Civitai",
             "url": "https://civitai.com",
             "category": "Art",
-            "status": "error",
+            "status": "healthy",
             "method": "api",
-            "lastScan": "2026-11-20T23:46:05.981Z",
-            "note": "REST API: /api/v1/images, /api/v1/models, /api/v1/tags",
-            "errorReason": "HTTP 503"
+            "lastScan": "2026-11-28T18:08:41.289Z",
+            "note": "REST API: /api/v1/images, /api/v1/models, /api/v1/tags"
         },
         {
             "name": "r/StableDiffusion",
@@ -316,11 +316,10 @@
             "name": "PromptHero",
             "url": "https://prompthero.com",
             "category": "Art",
-            "status": "error",
+            "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-11-20T23:46:05.981Z",
-            "note": "Prompt gallery signal — style/trend detection",
-            "errorReason": "HTTP 503"
+            "lastScan": "2026-11-28T18:08:41.289Z",
+            "note": "Prompt gallery signal — style/trend detection"
         },
         {
             "name": "OpenArt",
@@ -470,7 +469,7 @@
             "category": "Tech",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-11-28T09:58:11.298Z",
+            "lastScan": "2026-11-28T18:08:41.289Z",
             "note": null
         },
         {
