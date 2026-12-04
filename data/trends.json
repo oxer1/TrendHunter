@@ -1,6 +1,6 @@
 {
     "meta": {
-        "scanDate": "2026-12-03T23:49:02.435Z",
+        "scanDate": "2026-12-04T13:03:49.837Z",
         "version": "2.5.0",
         "totalTrends": 0,
         "categories": [
@@ -174,7 +174,7 @@
             "category": "AI",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-03T23:49:02.435Z",
+            "lastScan": "2026-12-04T13:03:49.837Z",
             "note": null
         },
         {
@@ -193,7 +193,7 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "metadata-only",
-            "lastScan": "2026-12-03T23:49:02.435Z",
+            "lastScan": "2026-12-04T13:03:49.837Z",
             "fallbackUsed": "metadata-only"
         },
         {
@@ -202,18 +202,17 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-03T23:49:02.435Z",
+            "lastScan": "2026-12-04T13:03:49.837Z",
             "fallbackUsed": "search-summary"
         },
         {
             "name": "UK Gambling Commission",
             "url": "https://gamblingcommission.gov.uk",
             "category": "iGaming",
-            "status": "error",
+            "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-03T23:49:02.435Z",
-            "note": "Regulatory updates",
-            "errorReason": "HTTP 429"
+            "lastScan": "2026-12-04T13:03:49.837Z",
+            "note": "Regulatory updates"
         },
         {
             "name": "Malta Gaming Authority (MGA)",
@@ -469,7 +468,7 @@
             "category": "Tech",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-03T23:49:02.435Z",
+            "lastScan": "2026-12-04T13:03:49.837Z",
             "note": null
         },
         {
