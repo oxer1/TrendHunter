@@ -1,6 +1,6 @@
 {
     "meta": {
-        "scanDate": "2026-12-30T10:28:35.906Z",
+        "scanDate": "2026-12-30T18:27:26.145Z",
         "version": "2.5.0",
         "totalTrends": 0,
         "categories": [
@@ -174,7 +174,7 @@
             "category": "AI",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-30T10:28:35.906Z",
+            "lastScan": "2026-12-30T18:27:26.145Z",
             "note": null
         },
         {
@@ -193,17 +193,18 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "metadata-only",
-            "lastScan": "2026-12-30T10:28:35.906Z",
+            "lastScan": "2026-12-30T18:27:26.145Z",
             "fallbackUsed": "metadata-only"
         },
         {
             "name": "IAGR",
             "url": "https://iagr.org",
             "category": "iGaming",
-            "status": "healthy",
+            "status": "error",
             "method": "direct",
-            "lastScan": "2026-12-30T10:28:35.906Z",
-            "fallbackUsed": "search-summary"
+            "lastScan": "2026-12-30T18:27:26.145Z",
+            "fallbackUsed": "search-summary",
+            "errorReason": "HTTP 429"
         },
         {
             "name": "UK Gambling Commission",
@@ -211,7 +212,7 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-30T10:28:35.906Z",
+            "lastScan": "2026-12-30T18:27:26.145Z",
             "note": "Regulatory updates"
         },
         {
@@ -229,7 +230,7 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-30T10:28:35.906Z",
+            "lastScan": "2026-12-30T18:27:26.145Z",
             "note": "EU regulatory insights"
         },
         {
@@ -238,7 +239,7 @@
             "category": "iGaming",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-30T10:28:35.906Z",
+            "lastScan": "2026-12-30T18:27:26.145Z",
             "note": "PDF-based reports",
             "fallbackUsed": "manual_link_drop"
         },
@@ -258,7 +259,7 @@
             "category": "Art",
             "status": "healthy",
             "method": "api",
-            "lastScan": "2026-12-30T10:28:35.906Z",
+            "lastScan": "2026-12-30T18:27:26.145Z",
             "note": "REST API: /api/v1/images, /api/v1/models, /api/v1/tags"
         },
         {
@@ -468,7 +469,7 @@
             "category": "Tech",
             "status": "healthy",
             "method": "direct",
-            "lastScan": "2026-12-30T10:28:35.906Z",
+            "lastScan": "2026-12-30T18:27:26.145Z",
             "note": null
         },
         {
